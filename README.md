@@ -54,7 +54,7 @@ Because rainy days are much rarer than dry days, the project also looks at how c
 
 ## c. GitHub Repository Link
 
-https://github.com/2026ct05004-bot/ML_Assign2
+https://github.com/2026ct05004-bot/ML_Assignment2/
 
 ---
 
