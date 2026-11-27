@@ -123,7 +123,7 @@ ML_Assign2/
      |-- decision_tree.pkl
      |-- knn.pkl
      |-- naive_bayes.pkl
-     |-- random_forest.pkl
+     |-- model.zip           #This file contains all .pkl files including random_forest.pkl
      |-- preprocessor.pkl
 ```
 
